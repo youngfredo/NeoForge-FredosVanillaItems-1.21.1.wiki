@@ -8,15 +8,15 @@ The list shows all infos (location, recipe, attributes etc.) for each item.
 <img width="503" height="254" alt="enderite blocks" src="https://github.com/user-attachments/assets/2cce4b59-259d-4cd0-8ee0-ecefe173e926" />  
 
 ### Enderite Ore
-**Enderite Ore** is a rare ore that _only_ generates inside the End dimension.  
-**Enderite Ore** is most commonly found around Y64.  
-**Enderite Ore** can only be mined with _Diamond_ and _Netherite_ Tools.  
-When mined, **Enderite Ore** has a _50% chance_ to drop 1 or 2 **Enderite Shards**.  
-The Fortune enchantment does _not_ work on **Enderite Ore**.  
+* **Enderite Ore** is a rare ore that _only_ generates inside the End dimension.  
+* **Enderite Ore** is most commonly found around Y64.  
+* **Enderite Ore** can only be mined with _Diamond_ and _Netherite_ Tools.  
+* When mined, **Enderite Ore** has a _50% chance_ to drop 1 or 2 **Enderite Shards**.  
+* The Fortune enchantment does _not_ work on **Enderite Ore**.  
   
 ### Block of Enderite
-The **Block of Enderite** is a decorative block similar to the vanilla ore-blocks (Gold, Diamond etc.)  
-To craft a **Block of Enderite** you need: 9x Enderite Ore  
+* The **Block of Enderite** is a decorative block similar to the vanilla ore-blocks (Gold, Diamond etc.)  
+* To craft a **Block of Enderite** you need: 9x Enderite Ore  
   
 <img width="472" height="262" alt="enderite block recipe" src="https://github.com/user-attachments/assets/e2d03264-9256-4c64-89f5-a9fa3cfa100e" />  
 
@@ -28,20 +28,20 @@ The **Enderite Shard** drops when mining **Enderite Ore**.
 The **Enderite Shard** is used to craft the **Enderite Ingot**.
 
 ### Enderite Ingot
-To craft an **Enderite Ingot** you need: 4x **Enderite Shard**, 4x **Echo Shard**, 1x **Ender Eye**  
+* To craft an **Enderite Ingot** you need: 4x **Enderite Shard**, 4x **Echo Shard**, 1x **Ender Eye**  
   
 <img width="473" height="263" alt="enderite ingot" src="https://github.com/user-attachments/assets/60a9b863-0b70-4463-97ba-04cd5a7b14e7" />  
   
-The **Enderite Ingot** is used to upgrade your _Netherite Gear_ inside the _Smithing Table_.  
+* The **Enderite Ingot** is used to upgrade your _Netherite Gear_ inside the _Smithing Table_.  
   
 ### Enderite Upgrade Smithing Template
-The **Enderite Upgrade Smithing Template** _can't_ be crafted and can _only_ be found inside End City chests.
+* The **Enderite Upgrade Smithing Template** _can't_ be crafted and can _only_ be found inside End City chests.
   
-The **Enderite Upgrade Smithing Template** is _used_ together with an **Enderite Ingot** inside the _Smithing Table_ to upgrade your _Netherite Gear_.  
+* The **Enderite Upgrade Smithing Template** is _used_ together with an **Enderite Ingot** inside the _Smithing Table_ to upgrade your _Netherite Gear_.  
   
 <img width="608" height="244" alt="netherite to enderite" src="https://github.com/user-attachments/assets/c95a8f7a-ad02-40fd-a17d-b4ec115686a6" />  
   
-To duplicate your **Enderite Upgrade Smithing Template** you need: 6x **Diamonds**, 1x **End Stone**, 1x **Enderite Upgrade Smithing Template**
+* To duplicate your **Enderite Upgrade Smithing Template** you need: 6x **Diamonds**, 1x **End Stone**, 1x **Enderite Upgrade Smithing Template**
   
 <img width="473" height="263" alt="enderite upgrade" src="https://github.com/user-attachments/assets/67f4d23b-ae1a-4c7b-b687-5d8025c57af5" />  
   
