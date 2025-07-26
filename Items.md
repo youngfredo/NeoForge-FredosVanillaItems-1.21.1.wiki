@@ -10,7 +10,7 @@ The list shows all infos (location, recipe, attributes etc.) for each item.
 ### Enderite Ore
 **Enderite Ore** is a rare ore that _only_ generates inside the End dimension.  
 **Enderite Ore** is most commonly found around Y64.  
-**Enderite Ore** can only be mined with _Diamond_ and _Netherite_ Tools.
+**Enderite Ore** can only be mined with _Diamond_ and _Netherite_ Tools.  
 When mined, **Enderite Ore** has a _50% chance_ to drop 1 or 2 **Enderite Shards**.  
 The Fortune enchantment does _not_ work on **Enderite Ore**.  
   
