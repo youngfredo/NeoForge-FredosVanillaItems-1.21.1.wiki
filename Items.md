@@ -70,3 +70,87 @@ To duplicate your **Enderite Upgrade Smithing Template** you need: 6x **Diamonds
 ### Enderite Shovel
 
 ### Enderite Hoe
+  
+# Ruby
+  
+## Blocks
+
+### Ruby Ore
+
+### Deepslate Ruby Ore
+
+### Block of Ruby
+
+## Items
+
+### Ruby
+
+## Armor
+
+### Ruby Helmet
+
+### Ruby Chestplate
+
+### Ruby Leggings
+
+### Ruby Boots
+
+## Tools
+
+### Ruby Sword
+
+### Ruby Axe
+
+### Ruby Pickaxe
+
+### Ruby Shovel
+
+### Ruby Hoe
+
+# Emerald
+
+## Armor
+
+### Emerald Helmet
+
+### Emerald Chestplate
+
+### Emerald Leggings
+
+### Emerald Boots
+
+## Tools
+
+### Emerald Sword
+
+### Emerald Axe
+
+### Emerald Pickaxe
+
+### Emerald Shovel
+
+### Emerald Hoe
+
+# Copper
+
+## Armor
+
+### Copper Helmet
+
+### Copper Chestplate
+
+### Copper Leggings
+
+### Copper Boots
+
+## Tools
+
+### Copper Sword
+
+### Copper Axe
+
+### Copper Pickaxe
+
+### Copper Shovel
+
+### Copper Hoe
