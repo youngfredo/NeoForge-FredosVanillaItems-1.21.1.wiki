@@ -15,7 +15,7 @@ The list shows all infos (location, recipe, attributes etc.) for each item.
 * The Fortune enchantment does _not_ work on **Enderite Ore**.  
   
 ### Block of Enderite
-* The **Block of Enderite** is a decorative block similar to the vanilla ore-blocks (Gold, Diamond etc.)  
+* The **Block of Enderite** is a decorative block similar to the vanilla ore-blocks (Gold, Diamond etc.).  
 * To craft a **Block of Enderite** you need: 9x **Enderite Ore**  
   
 <img width="472" height="262" alt="enderite block recipe" src="https://github.com/user-attachments/assets/e2d03264-9256-4c64-89f5-a9fa3cfa100e" />  
