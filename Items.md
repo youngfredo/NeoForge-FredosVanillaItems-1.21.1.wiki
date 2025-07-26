@@ -43,4 +43,30 @@ The **Enderite Upgrade Smithing Template** is _used_ together with an **Enderite
   
 To duplicate your **Enderite Upgrade Smithing Template** you need: 6x **Diamonds**, 1x **End Stone**, 1x **Enderite Upgrade Smithing Template**
   
-<img width="473" height="263" alt="enderite upgrade" src="https://github.com/user-attachments/assets/67f4d23b-ae1a-4c7b-b687-5d8025c57af5" />
+<img width="473" height="263" alt="enderite upgrade" src="https://github.com/user-attachments/assets/67f4d23b-ae1a-4c7b-b687-5d8025c57af5" />  
+  
+## Armor  
+  
+<img width="1011" height="253" alt="enderite armor" src="https://github.com/user-attachments/assets/bcb25134-cd64-450c-a668-4e4117f11cc0" />  
+
+### Enderite Helmet
+
+### Enderite Chestplate
+
+### Enderite Leggings
+
+### Enderite Boots
+  
+## Tools  
+  
+<img width="1260" height="252" alt="enderite tools" src="https://github.com/user-attachments/assets/b0cfe016-f303-4718-8854-51a36b472745" />  
+  
+### Enderite Sword
+
+### Enderite Axe
+
+### Enderite Pickaxe
+
+### Enderite Shovel
+
+### Enderite Hoe
