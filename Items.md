@@ -24,8 +24,8 @@ The list shows all infos (location, recipe, attributes etc.) for each item.
 <img width="760" height="255" alt="enderite items" src="https://github.com/user-attachments/assets/fb535ffb-0890-46f2-a9d6-18f0b8865c58" />  
 
 ### Enderite Shard 
-The **Enderite Shard** drops when mining **Enderite Ore**.  
-The **Enderite Shard** is used to craft the **Enderite Ingot**.
+* The **Enderite Shard** drops when mining **Enderite Ore**.  
+* The **Enderite Shard** is used to craft the **Enderite Ingot**.
 
 ### Enderite Ingot
 * To craft an **Enderite Ingot** you need: 4x **Enderite Shard**, 4x **Echo Shard**, 1x **Ender Eye**  
