@@ -9,7 +9,7 @@ Dropped when mining **Ruby Ore**.
   
 For more information check out the [Ruby Ore Documentation](https://github.com/youngfredo/NeoForge-FredosVanillaItems-1.21.1/wiki/Ores#ruby-ore)
 ## Usage
-* **Ruby** can be used to craft **Ruby Armor**.
+* **Ruby** can be used to craft [Ruby Armor](https://github.com/youngfredo/NeoForge-FredosVanillaItems-1.21.1/wiki/Armor#ruby-armor).
 * **Ruby** can be used to craft **Ruby Tools**.
 * **Ruby** can be used to craft **Ruby Apples**.
 * **Ruby** can be used to craft **Ruby Block**.
@@ -49,7 +49,7 @@ Can be crafted using 4x Echo Shards, 4x **Enderite Shards**, 1x Eye of Ender
 <img width="372" height="186" alt="2025-08-19_01 12 47" src="https://github.com/user-attachments/assets/0ac434f9-c3cf-4d2f-aecd-c5f56d0a9fd4" />
 
 ## Usage
-* **Enderite Ingot** can be used to upgrade your Netherite Armor to **Enderite Armor**.
+* **Enderite Ingot** can be used to upgrade your Netherite Armor to [Enderite Armor](https://github.com/youngfredo/NeoForge-FredosVanillaItems-1.21.1/wiki/Armor#enderite-armor).
 * **Enderite Ingot** can be used to upgrade your Netherite Tools to **Enderite Tools**.
 * **Enderite Ingot** can be used to craft **Enderite Block**.
 * **Enderite Ingot** can be used as an Ingredient for Trim Template coloring.
